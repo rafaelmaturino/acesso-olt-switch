@@ -1,0 +1,14 @@
+# Credenciais e dados locais — nunca publicar
+.env
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build (PyInstaller)
+build/
+dist/
+*.spec
